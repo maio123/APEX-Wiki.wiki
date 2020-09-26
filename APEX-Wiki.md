@@ -1,1 +1,1 @@
-Welcome to the APEX-Wiki wiki!
+Welcome to the APEX-Wiki!
