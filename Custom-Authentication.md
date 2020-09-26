@@ -1,4 +1,4 @@
-## How to create a sinple custom authentication
+### How to create a simple custom authentication
 
 ```
 drop table PVI_USER purge; 
