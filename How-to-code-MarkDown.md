@@ -10,12 +10,12 @@ We can define a `variable` in the text.
 <p>we can write HTML</p>
 ```
 
-or C++
+or C++:
 ```c++
-a = 1++
+a = i++
 ```
 
-or SQL
+or SQL:
 ```sql
 select 1 from DUAL;
 ```
@@ -25,4 +25,5 @@ select 1 from DUAL;
 a link:
 [A Link](http://www.github.com)
 
+a Picture:
 ![An Image](http://picsum.photos/200/200)
