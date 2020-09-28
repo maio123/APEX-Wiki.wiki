@@ -32,4 +32,7 @@
    cp -r images/ /u01/userhome/oracle/apex/
    ```
 
+6. Problem `REST Data Service 404 Not Found` beim Ausführen einer APEX Anwendung.
+ 
+   Dies konnte dadurch behoben werden, dass in der APEX app user friendly URLS ausgeschaltet wurde (APP Einstellungen). 
     
