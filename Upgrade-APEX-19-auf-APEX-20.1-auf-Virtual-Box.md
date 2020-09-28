@@ -1,6 +1,6 @@
 1. Shared Folder mit Virtual Box einrichten
-2. Installalationsskripte herunterladen (liegen dann im Ordner "apex")
-3. Auf VB mit dem Terminal in den shared folder gehen
+2. Installalationsskripte herunterladen und in den shared folxer legen (liegen dann im Ordner "apex")
+3. Auf der VM mit dem Terminal in den shared folder/apex gehen
 4. Skripte ausführen
    ```
    sqplus 
@@ -14,17 +14,19 @@
  
 5. Bilder installieren
 
-   ```
-   cp -r images/ /u01/userhome/oracle/apex/
-   ```
 
-   in /home/oracle/bin liegt u.a. ords.sh zum starten und stoppen des ORDS Services.
+   In /home/oracle/bin liegt u.a. ords.sh zum starten und stoppen des ORDS Services.
    In dem Skript gibt 
    '''
     APEXWARDEFAULT="/home/oracle/ords/ords.war"
    ```
    Auskunft, wo das ords Verzeichnis liegt. Im Unterorder params findet man in den Parametern:
-  '''
+  ```
    standalone.static.images=/u01/userhome/oracle/apex/images
-''
-   der zeigt, wo ORDS die Bilder haben will. 
+```
+   der zeigt, wo ORDS die Bilder haben will.
+   ```
+   cp -r images/ /u01/userhome/oracle/apex/
+   ```
+
+    
