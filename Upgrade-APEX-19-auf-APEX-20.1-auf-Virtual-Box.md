@@ -15,17 +15,20 @@
 5. Bilder installieren
 
 
-   In /home/oracle/bin liegt u.a. ords.sh zum starten und stoppen des ORDS Services.
+   In `/home/oracle/bin` liegt u.a. `ords.sh` zum starten und stoppen des ORDS Services.
    In dem Skript gibt 
-   '''
+   ```
     APEXWARDEFAULT="/home/oracle/ords/ords.war"
    ```
    Auskunft, wo das ords Verzeichnis liegt. Im Unterorder params findet man in den Parametern:
-  ```
-   standalone.static.images=/u01/userhome/oracle/apex/images
-```
-   der zeigt, wo ORDS die Bilder haben will.
    ```
+   standalone.static.images=/u01/userhome/oracle/apex/images
+   ```
+   der zeigt, wo ORDS die Bilder haben will.
+   Dahin kopieren mit:
+   
+   ```
+   cd /shared folder/apex
    cp -r images/ /u01/userhome/oracle/apex/
    ```
 
