@@ -36,3 +36,11 @@
  
    Dies konnte dadurch behoben werden, dass in der APEX app user friendly URLS ausgeschaltet wurde (APP Einstellungen). 
     
+7. Falls der REST Data Service neu gestartet werden soll:
+   
+   ```
+   cd /home/oracle/bin
+   sudo -s
+   ./ords.sh start/stop/status/restart
+   exit
+   ```
