@@ -28,3 +28,6 @@ var formattedBody = "&P2_ALERT_NUMBER. \n\n Title:\n&P2_TITLE.\n\n Absract:\n&P2
 var mailToLink = "mailto:?subject=&P2_ALERT_NUMBER.&body=" + encodeURIComponent(formattedBody);
 window.location.href = mailToLink;
 ```
+
+Siehe auch:
+[Verweise auf Mailadressen](https://wiki.selfhtml.org/wiki/HTML/Tutorials/Links/Verweise_auf_Mailadressen)
