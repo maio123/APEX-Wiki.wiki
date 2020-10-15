@@ -32,4 +32,5 @@ Link Text
 ```
 
 Important: 
-Unset `Escape Special Characters` for column 'LINK_DISPLAY'.
+
+Unset `Escape Special Characters` for column `LINK_DISPLAY`.
