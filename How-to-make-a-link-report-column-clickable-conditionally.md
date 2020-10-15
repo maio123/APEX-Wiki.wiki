@@ -11,7 +11,7 @@ Region SQL:
 ```
 select 
   remark_id
-, case when CREATED_BY = :APP_USER then '<img src="#IMAGE_PREFIX#app_ui/img/icons/apex-edit-pencil.png" class="apex-edit-pencil" alt="Edit">' else null end link_display   
+, case when CREATED_BY = :APP_USER then '<img src="#IMAGE_PREFIX#app_ui/img/icons/apex-edit-pencil.png" class="apex-edit-pencil" alt="Edit">' end link_display   
 , alert_id
 , text as remark
 , created_by
