@@ -1,6 +1,6 @@
 1. Add a normal link column with the desired page link
 1. Add an invisible column that contains conditionally the icon used for the link 
-1. Use the column conditionaly containing the icon as display value in the link column    
+1. Use the column conditionaly containing the icon as `Link Text` value in the link column    
   
 Example:
 
