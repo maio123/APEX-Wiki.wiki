@@ -17,3 +17,9 @@ apex.message.showErrors([
  } 
 ]);
 ```
+
+Trigger a document event that can be cought by a custom event handler:
+
+```
+$(document).trigger('my_important_event');
+``` 
