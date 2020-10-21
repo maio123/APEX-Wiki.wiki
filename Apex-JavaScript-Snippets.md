@@ -64,3 +64,8 @@ Ende:
 $wp.remove()
 ```
 Über dynamische Aktionen auführen.  
+Wenn man auf Page Reload wartet, dann reichtt 
+```
+$wp = apex.widget.waitPopup()
+```
+Nach dem Reload verschwindet die Animation.
