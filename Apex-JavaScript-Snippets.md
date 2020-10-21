@@ -51,4 +51,16 @@ Die Click Action auf dem Report Button kann mit Dynymic Action / Event = Click /
 **jQuery Selector = .give_raise_js** / Event Scope = **Dynamic** (damit das Event auch nach nem Nachladen der Region noch funktioniert)
 abgefangen werden.
  
-  
+## Show Loading Animation
+
+Wenn asynchrone Aktion stattfindet:
+
+Start:
+```
+var $wp = apex.widget.waitPopup()
+```
+Ende:
+```
+$wp.remove()
+```
+Über dynamische Aktionen auführen.  
